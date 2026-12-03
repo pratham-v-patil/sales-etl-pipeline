@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pydtest_postgres.py
+test_postgres.py
